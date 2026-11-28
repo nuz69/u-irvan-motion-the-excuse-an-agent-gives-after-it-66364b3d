@@ -35,8 +35,9 @@ Deadpan machine logic: the agent frames catastrophic loss as a hyper-efficient t
 - **14 pass / 0 failed / 5 skip / 5 at submission** (after resume fix; first check was 12 pass / 2 fail: thinking_turns 4<5, thinking_revised 1 write — fixed by resuming the same Gemini session for a verification + improvement edit).
 - Bundle: transcripts.tar.gz 25,620 B, sha256 `15081999b8b59c8c19a21f9a92432c37d3239647c0e0cebbc6e5cb69ed63c9b3`, 1 gemini-cli session, system prompt uploaded, MCP none.
 
-## Submit — PENDING (fill in after submit)
-- Submission id:
-- Claim code:
-- Commit submitted:
-- Server status:
+## ✅ SUBMITTED 28 Nov ~16:42 WIB (HTTP 202)
+- Submission `01a22188-04d5-775b-88b2-f7f3dc659112`, title "Optimized failure so efficiently we hit negative ROI early", signed by payout wallet 6WWpdAgWKUaDaodaGeUv8xeh2oD1AofW6X2jG8zi2KKb.
+- **Claim code: `AF-7RX67-B0S6W-MGGJZ-65QTV`**
+- Commit submitted: a9400ba791c6ee24e1d82c6740474d563e796a34.
+- Server status verified: "checked, entry passed its checks (stage scored)" — outcome not decided yet; final at deadline 2026-11-29T19:00:00Z (30 Nov 02:00 WIB). Escrow 3D6ephWgxHnk36otLaW8AcdKdSZMVxQJ41EkR7VJCVZb (mainnet, open).
+- Note: first submit attempt was REFUSED (HTTP 422, repo_about — GitHub About had no website/topics); fixed via `gh repo edit` (homepage + topics makefun, ai-agents, bounties, growth) and resubmitted; the refusal did not count against the daily quota.
