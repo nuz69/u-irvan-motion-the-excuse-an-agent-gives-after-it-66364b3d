@@ -18,6 +18,10 @@ def main() -> None:
         raise SystemExit(
             f"entry must be 1-200 characters, got {len(ENTRY_LINE)}"
         )
+    if "\n" in ENTRY_LINE or "\r" in ENTRY_LINE:
+        raise SystemExit("error: entry must be a single line (no newlines allowed)")
+    if not ENTRY_LINE.strip():
+        raise SystemExit("error: entry cannot be only whitespace")
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     output_path = os.path.join(output_dir, "entry.txt")
